@@ -1,0 +1,17 @@
+==This Wiki is...==
+# Dokdo Friends's ENGLISH help page(wiki).
+# Dokdo Friends's developer must watch this wiki.
+
+==You must be...==
+# You must use ENGLISH. Issues, Commits, Wiki pages must written in English.
+# If your English Ability is low, Please use Translater.
+# Typical translators are as follows.
+## Papago(https://papago.naver.com)
+## Google Translate(https://translate.google.com)
+
+==Check List==
+# Please watch document '''[[Check List]]'''
+# Check List include guideline.
+
+==Thanks for Reading==
+* Thank you!
